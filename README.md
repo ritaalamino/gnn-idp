@@ -86,6 +86,10 @@ The quantum-inspired term and its classical control show no significant differen
 of the three iterations. Transfer from synthetic to real logs is partial; see the result maps in
 `results_v2/MAPA_RESULTADOS.md` and `results_real/MAPA_RESULTADOS_v3.md`.
 
+## License
+
+MIT. See `LICENSE`.
+
 ## Contact
 
 Rita Carolina Alamino Borges da Costa Felice, PPGEGC/UFSC.
