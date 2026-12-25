@@ -1,0 +1,5 @@
+fonte,alvo,p,categoria,R,LD,exclusividade,suporte
+Send Fine,Payment,0.995,C5 Comportamental,0.327,0.856,0.665,23332
+Insert Fine Notification,Send Appeal to Prefecture,0.96,C1 Sequencial,0.964,0.996,0.035,3996
+Insert Fine Notification,Payment,0.945,C2 Causal,0.28,0.802,0.717,19739
+Payment,Send for Credit Collection,0.921,C2 Causal,0.036,0.277,0.964,2126

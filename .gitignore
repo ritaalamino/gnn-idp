@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+*.parquet
+runs/
+dados.pkl
+grafos*.pkl

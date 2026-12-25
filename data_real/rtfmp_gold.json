@@ -1,0 +1,34 @@
+{
+ "fonte": "Felice, Bastos e Sell (em avaliação): dipo_validation.json / dipo_validation.py e Tabela III (mapa causal). Log: de Leoni e Mannhardt (2015); modelo normativo: Mannhardt et al. (2016).",
+ "precondicoes_modelo": {
+  "Send Fine": ["Create Fine"],
+  "Insert Fine Notification": ["Create Fine", "Send Fine"],
+  "Add penalty": ["Create Fine", "Send Fine", "Insert Fine Notification"],
+  "Send for Credit Collection": ["Create Fine", "Send Fine", "Insert Fine Notification", "Add penalty"],
+  "Insert Date Appeal to Prefecture": ["Create Fine"],
+  "Send Appeal to Prefecture": ["Create Fine", "Insert Date Appeal to Prefecture"],
+  "Receive Result Appeal from Prefecture": ["Create Fine", "Insert Date Appeal to Prefecture", "Send Appeal to Prefecture"],
+  "Notify Result Appeal to Offender": ["Create Fine", "Insert Date Appeal to Prefecture", "Send Appeal to Prefecture", "Receive Result Appeal from Prefecture"],
+  "Appeal to Judge": ["Create Fine"],
+  "Payment": ["Create Fine"]
+ },
+ "transitivas_em_excesso": [
+  ["Send Fine", "Receive Result Appeal from Prefecture"],
+  ["Insert Fine Notification", "Notify Result Appeal to Offender"],
+  ["Send Fine", "Notify Result Appeal to Offender"],
+  ["Insert Fine Notification", "Receive Result Appeal from Prefecture"],
+  ["Send Fine", "Send Appeal to Prefecture"],
+  ["Send Fine", "Insert Date Appeal to Prefecture"],
+  ["Send Fine", "Appeal to Judge"]
+ ],
+ "causais_entre_pares": [
+  {"par": ["Payment", "Send for Credit Collection"], "tipo": "exclusão", "linha_tabela_III": 3},
+  {"par": ["Appeal to Judge", "Insert Date Appeal to Prefecture"], "tipo": "alternativa inclusiva", "linha_tabela_III": 4}
+ ],
+ "divergencias_modelo_log": [
+  ["Insert Date Appeal to Prefecture", "Receive Result Appeal from Prefecture"],
+  ["Send Appeal to Prefecture", "Receive Result Appeal from Prefecture"],
+  ["Insert Date Appeal to Prefecture", "Notify Result Appeal to Offender"],
+  ["Send Appeal to Prefecture", "Notify Result Appeal to Offender"]
+ ]
+}

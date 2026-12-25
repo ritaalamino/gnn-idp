@@ -1,0 +1,10 @@
+fonte,alvo,p,categoria,R,LD,exclusividade,suporte
+T16 Report reasons to hold request,T20 Print report Y to stop indication,0.999,C5 Comportamental,1.0,1.0,0.0,20
+T11 Create document X request unlicensed,T15 Print document X request unlicensed,0.998,C1 Sequencial,1.0,1.0,0.0,39
+T16 Report reasons to hold request,T19 Determine report Y to stop indication,0.998,C5 Comportamental,1.0,1.0,0.0,20
+T07-3 Draft intern advice hold for aspect 3,T07-2 Draft intern advice aspect 2,0.997,C5 Comportamental,0.267,0.5,0.2,4
+T11 Create document X request unlicensed,T14 Determine document X request unlicensed,0.995,C1 Sequencial,1.0,1.0,0.0,39
+T08 Draft and send request for advice,T09-1 Process or receive external advice from party 1,0.995,C1 Sequencial,1.0,0.286,0.0,7
+T17 Check report Y to stop indication,T20 Print report Y to stop indication,0.994,C5 Comportamental,1.0,1.0,0.0,20
+T12 Check document X request unlicensed,T15 Print document X request unlicensed,0.975,C5 Comportamental,1.0,1.0,0.0,39
+T07-3 Draft intern advice hold for aspect 3,T09-2 Process or receive external advice from party 2,0.957,C1 Sequencial,1.0,1.0,0.0,1

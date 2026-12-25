@@ -1,0 +1,22 @@
+# QGNN-IDP — GNN-IDP + extensão de atenção quântica (Seção 6.9)
+emb_dim: 64
+hidden: 128
+heads1: 8
+heads2: 4
+num_bases: 4
+dropout: 0.2
+use_rgcn: true
+heterogeneous: true
+pair_heads: 4
+use_pair_evidence: true
+quantum: true
+n_qubits: 4
+q_layers: 2
+q_encoding: angle      # ou amplitude
+lambda_mix: 0.5        # λ inicial (Eq. 6.7); λ = 1 reduz ao GNN-IDP
+learn_lambda: true
+beta: 1.0
+lr: 0.003
+weight_decay: 0.0001
+epochs: 150
+patience: 30

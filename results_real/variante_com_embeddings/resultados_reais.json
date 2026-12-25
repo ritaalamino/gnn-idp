@@ -1,0 +1,977 @@
+{
+ "RTFMP (com modelo normativo)": {
+  "n_candidatos": 88,
+  "n_positivos": 9,
+  "n_nao_rotulados": 8,
+  "metodos": {
+   "Estatístico R (limiar 0,99)": {
+    "auc_pr": [
+     0.8549382716049383,
+     0.0
+    ],
+    "auc_roc": [
+     0.9420970266040689,
+     0.0
+    ],
+    "precisao": [
+     1.0,
+     0.0
+    ],
+    "revocacao": [
+     0.7777777777777778,
+     0.0
+    ],
+    "f1": [
+     0.8750000000000001,
+     0.0
+    ],
+    "precisao_05": [
+     1.0,
+     0.0
+    ],
+    "revocacao_05": [
+     0.7777777777777778,
+     0.0
+    ],
+    "f1_05": [
+     0.8750000000000001,
+     0.0
+    ],
+    "r_precisao": [
+     0.7777777777777778,
+     0.0
+    ],
+    "n": 1
+   },
+   "Estatístico LD (limiar 0,99)": {
+    "auc_pr": [
+     0.6200617283950618,
+     0.0
+    ],
+    "auc_roc": [
+     0.8896713615023475,
+     0.0
+    ],
+    "precisao": [
+     0.7142857142857143,
+     0.0
+    ],
+    "revocacao": [
+     0.5555555555555556,
+     0.0
+    ],
+    "f1": [
+     0.6250000000000001,
+     0.0
+    ],
+    "precisao_05": [
+     0.2413793103448276,
+     0.0
+    ],
+    "revocacao_05": [
+     0.7777777777777778,
+     0.0
+    ],
+    "f1_05": [
+     0.368421052631579,
+     0.0
+    ],
+    "r_precisao": [
+     0.6666666666666666,
+     0.0
+    ],
+    "n": 1
+   },
+   "Inductive Miner": {
+    "auc_pr": [
+     0.1763888888888889,
+     0.0
+    ],
+    "auc_roc": [
+     0.5899843505477309,
+     0.0
+    ],
+    "precisao": [
+     0.4,
+     0.0
+    ],
+    "revocacao": [
+     0.2222222222222222,
+     0.0
+    ],
+    "f1": [
+     0.2857142857142857,
+     0.0
+    ],
+    "precisao_05": [
+     0.4,
+     0.0
+    ],
+    "revocacao_05": [
+     0.2222222222222222,
+     0.0
+    ],
+    "f1_05": [
+     0.2857142857142857,
+     0.0
+    ],
+    "r_precisao": [
+     0.3333333333333333,
+     0.0
+    ],
+    "n": 1
+   },
+   "Raso": {
+    "auc_pr": [
+     0.6594632015919331,
+     0.16108936700068008
+    ],
+    "auc_roc": [
+     0.9149452269170577,
+     0.024755088928629453
+    ],
+    "precisao": [
+     0.5805050505050505,
+     0.1838445812401206
+    ],
+    "revocacao": [
+     0.7777777777777779,
+     0.24567591039669623
+    ],
+    "f1": [
+     0.6562793093845725,
+     0.2065770620339373
+    ],
+    "precisao_05": [
+     0.4570940170940171,
+     0.10616945870358693
+    ],
+    "revocacao_05": [
+     0.8111111111111111,
+     0.24595492912420724
+    ],
+    "f1_05": [
+     0.57797594997595,
+     0.1592503772946848
+    ],
+    "r_precisao": [
+     0.6333333333333334,
+     0.22253065015999707
+    ],
+    "n": 10
+   },
+   "Raso+": {
+    "auc_pr": [
+     0.6916916506201709,
+     0.11458308181629522
+    ],
+    "auc_roc": [
+     0.9073552425665102,
+     0.013693643336461319
+    ],
+    "precisao": [
+     0.4808391608391608,
+     0.18083506846857794
+    ],
+    "revocacao": [
+     0.6444444444444445,
+     0.23888171106069778
+    ],
+    "f1": [
+     0.5496582365003417,
+     0.20306568889031443
+    ],
+    "precisao_05": [
+     0.4969230769230769,
+     0.1826533921665677
+    ],
+    "revocacao_05": [
+     0.6888888888888889,
+     0.24455665213658043
+    ],
+    "f1_05": [
+     0.5762816131237185,
+     0.20633647490619758
+    ],
+    "r_precisao": [
+     0.6111111111111112,
+     0.13094570021973104
+    ],
+    "n": 10
+   },
+   "GNN-IDP v2 (1 semente)": {
+    "auc_pr": [
+     0.750913900913901,
+     0.0
+    ],
+    "auc_roc": [
+     0.9248826291079812,
+     0.0
+    ],
+    "precisao": [
+     0.6666666666666666,
+     0.0
+    ],
+    "revocacao": [
+     0.6666666666666666,
+     0.0
+    ],
+    "f1": [
+     0.6666666666666666,
+     0.0
+    ],
+    "precisao_05": [
+     0.6666666666666666,
+     0.0
+    ],
+    "revocacao_05": [
+     0.6666666666666666,
+     0.0
+    ],
+    "f1_05": [
+     0.6666666666666666,
+     0.0
+    ],
+    "r_precisao": [
+     0.6666666666666666,
+     0.0
+    ],
+    "n": 1
+   },
+   "GNN-IDP v3": {
+    "auc_pr": [
+     0.6692278866931272,
+     0.1162479306101624
+    ],
+    "auc_roc": [
+     0.9205007824726135,
+     0.01650256817084705
+    ],
+    "precisao": [
+     0.2,
+     0.447213595499958
+    ],
+    "revocacao": [
+     0.02222222222222222,
+     0.04969039949999532
+    ],
+    "f1": [
+     0.039999999999999994,
+     0.08944271909999157
+    ],
+    "precisao_05": [
+     0.4666666666666667,
+     0.42736271349860283
+    ],
+    "revocacao_05": [
+     0.3111111111111111,
+     0.3083208205669246
+    ],
+    "f1_05": [
+     0.36681749622926096,
+     0.34747543597281333
+    ],
+    "r_precisao": [
+     0.6666666666666666,
+     0.13608276348795437
+    ],
+    "n": 5
+   },
+   "GNN-IDP v3 (ensemble)": {
+    "auc_pr": [
+     0.76994301994302,
+     0.0
+    ],
+    "auc_roc": [
+     0.9499217527386541,
+     0.0
+    ],
+    "precisao": [
+     0.0,
+     0.0
+    ],
+    "revocacao": [
+     0.0,
+     0.0
+    ],
+    "f1": [
+     0.0,
+     0.0
+    ],
+    "precisao_05": [
+     0.75,
+     0.0
+    ],
+    "revocacao_05": [
+     0.3333333333333333,
+     0.0
+    ],
+    "f1_05": [
+     0.46153846153846156,
+     0.0
+    ],
+    "r_precisao": [
+     0.6666666666666666,
+     0.0
+    ],
+    "n": 1
+   }
+  },
+  "acerto_categoria_nos_positivos_detectados": null,
+  "limiar_ensemble": 0.9513000011444092
+ },
+ "RTFMP (sem modelo normativo)": {
+  "n_candidatos": 110,
+  "n_positivos": 31,
+  "n_nao_rotulados": 8,
+  "metodos": {
+   "Estatístico R (limiar 0,99)": {
+    "auc_pr": [
+     0.9769187986651835,
+     0.0
+    ],
+    "auc_roc": [
+     0.9831894593366652,
+     0.0
+    ],
+    "precisao": [
+     1.0,
+     0.0
+    ],
+    "revocacao": [
+     0.8064516129032258,
+     0.0
+    ],
+    "f1": [
+     0.8928571428571428,
+     0.0
+    ],
+    "precisao_05": [
+     1.0,
+     0.0
+    ],
+    "revocacao_05": [
+     0.9354838709677419,
+     0.0
+    ],
+    "f1_05": [
+     0.9666666666666666,
+     0.0
+    ],
+    "r_precisao": [
+     0.9354838709677419,
+     0.0
+    ],
+    "n": 1
+   },
+   "Estatístico LD (limiar 0,99)": {
+    "auc_pr": [
+     0.7684880653807618,
+     0.0
+    ],
+    "auc_roc": [
+     0.8502953203089505,
+     0.0
+    ],
+    "precisao": [
+     0.9,
+     0.0
+    ],
+    "revocacao": [
+     0.5806451612903226,
+     0.0
+    ],
+    "f1": [
+     0.7058823529411764,
+     0.0
+    ],
+    "precisao_05": [
+     0.5,
+     0.0
+    ],
+    "revocacao_05": [
+     0.7096774193548387,
+     0.0
+    ],
+    "f1_05": [
+     0.5866666666666667,
+     0.0
+    ],
+    "r_precisao": [
+     0.6774193548387096,
+     0.0
+    ],
+    "n": 1
+   },
+   "Inductive Miner": {
+    "auc_pr": [
+     0.47488027469052135,
+     0.0
+    ],
+    "auc_roc": [
+     0.6562925942753295,
+     0.0
+    ],
+    "precisao": [
+     0.7857142857142857,
+     0.0
+    ],
+    "revocacao": [
+     0.3548387096774194,
+     0.0
+    ],
+    "f1": [
+     0.48888888888888893,
+     0.0
+    ],
+    "precisao_05": [
+     0.7857142857142857,
+     0.0
+    ],
+    "revocacao_05": [
+     0.3548387096774194,
+     0.0
+    ],
+    "f1_05": [
+     0.48888888888888893,
+     0.0
+    ],
+    "r_precisao": [
+     0.45161290322580644,
+     0.0
+    ],
+    "n": 1
+   },
+   "Raso": {
+    "auc_pr": [
+     0.781434537881099,
+     0.06034242896307153
+    ],
+    "auc_roc": [
+     0.8615402089959108,
+     0.05336535369585322
+    ],
+    "precisao": [
+     0.7951718008239748,
+     0.08592074904086641
+    ],
+    "revocacao": [
+     0.6064516129032258,
+     0.09098578839271473
+    ],
+    "f1": [
+     0.6838015687264961,
+     0.0822102932125576
+    ],
+    "precisao_05": [
+     0.7035978835978837,
+     0.04546694797595998
+    ],
+    "revocacao_05": [
+     0.6161290322580646,
+     0.0918080611016626
+    ],
+    "f1_05": [
+     0.6516822484244719,
+     0.06403126585411555
+    ],
+    "r_precisao": [
+     0.6741935483870968,
+     0.010200895677962505
+    ],
+    "n": 10
+   },
+   "Raso+": {
+    "auc_pr": [
+     0.8262684005243,
+     0.02823858117017908
+    ],
+    "auc_roc": [
+     0.8832803271240344,
+     0.04031414356296716
+    ],
+    "precisao": [
+     0.7843524374176548,
+     0.056447123231151364
+    ],
+    "revocacao": [
+     0.5709677419354839,
+     0.0900276803825139
+    ],
+    "f1": [
+     0.6537086952181292,
+     0.06662816601885788
+    ],
+    "precisao_05": [
+     0.7766969696969697,
+     0.03862984694497699
+    ],
+    "revocacao_05": [
+     0.5806451612903226,
+     0.09123958466923195
+    ],
+    "f1_05": [
+     0.6586642865690694,
+     0.06964410366117854
+    ],
+    "r_precisao": [
+     0.7967741935483871,
+     0.021772534119695236
+    ],
+    "n": 10
+   },
+   "GNN-IDP v2 (1 semente)": {
+    "auc_pr": [
+     0.7718332711586635,
+     0.0
+    ],
+    "auc_roc": [
+     0.8473421172194456,
+     0.0
+    ],
+    "precisao": [
+     0.8823529411764706,
+     0.0
+    ],
+    "revocacao": [
+     0.4838709677419355,
+     0.0
+    ],
+    "f1": [
+     0.625,
+     0.0
+    ],
+    "precisao_05": [
+     0.8823529411764706,
+     0.0
+    ],
+    "revocacao_05": [
+     0.4838709677419355,
+     0.0
+    ],
+    "f1_05": [
+     0.625,
+     0.0
+    ],
+    "r_precisao": [
+     0.6129032258064516,
+     0.0
+    ],
+    "n": 1
+   },
+   "GNN-IDP v3": {
+    "auc_pr": [
+     0.7664419998647268,
+     0.05587071975323353
+    ],
+    "auc_roc": [
+     0.8683325761017718,
+     0.023367336598217717
+    ],
+    "precisao": [
+     0.8357142857142857,
+     0.14908308189101285
+    ],
+    "revocacao": [
+     0.3548387096774194,
+     0.1270001270001905
+    ],
+    "f1": [
+     0.4941519176848222,
+     0.1548748397036154
+    ],
+    "precisao_05": [
+     0.7865969324792855,
+     0.11051011291351101
+    ],
+    "revocacao_05": [
+     0.5290322580645161,
+     0.14171537184831481
+    ],
+    "f1_05": [
+     0.6253728661275831,
+     0.12748629002934395
+    ],
+    "r_precisao": [
+     0.6387096774193548,
+     0.01442624501612766
+    ],
+    "n": 5
+   },
+   "GNN-IDP v3 (ensemble)": {
+    "auc_pr": [
+     0.7920106254331878,
+     0.0
+    ],
+    "auc_roc": [
+     0.8832348932303499,
+     0.0
+    ],
+    "precisao": [
+     1.0,
+     0.0
+    ],
+    "revocacao": [
+     0.2903225806451613,
+     0.0
+    ],
+    "f1": [
+     0.45000000000000007,
+     0.0
+    ],
+    "precisao_05": [
+     0.8181818181818182,
+     0.0
+    ],
+    "revocacao_05": [
+     0.5806451612903226,
+     0.0
+    ],
+    "f1_05": [
+     0.679245283018868,
+     0.0
+    ],
+    "r_precisao": [
+     0.6451612903225806,
+     0.0
+    ],
+    "n": 1
+   }
+  },
+  "acerto_categoria_nos_positivos_detectados": 0.6666666666666666,
+  "limiar_ensemble": 0.9513000011444092
+ },
+ "RTFMP": {
+  "casos": 150370,
+  "eventos": 561470,
+  "atividades": 11,
+  "arestas_modelo": 22,
+  "candidatos": 88,
+  "detectados": 0,
+  "por_categoria": {
+   "C1": 0,
+   "C2": 0,
+   "C3": 0,
+   "C4": 0,
+   "C5": 0
+  },
+  "detectados_com_R_ge_099": 0,
+  "pares_R_ge_099": 7,
+  "tempo_grafo_s": 27.5,
+  "tempo_inferencia_ms": 6.3,
+  "top": []
+ },
+ "BPIC 2012": {
+  "casos": 13087,
+  "eventos": 164506,
+  "atividades": 23,
+  "arestas_modelo": 80,
+  "candidatos": 426,
+  "detectados": 17,
+  "por_categoria": {
+   "C1": 17,
+   "C2": 0,
+   "C3": 0,
+   "C4": 0,
+   "C5": 0
+  },
+  "detectados_com_R_ge_099": 17,
+  "pares_R_ge_099": 118,
+  "tempo_grafo_s": 2.5,
+  "tempo_inferencia_ms": 16.9,
+  "top": [
+   {
+    "fonte": "O_SELECTED",
+    "alvo": "A_ACTIVATED",
+    "p": 1.0,
+    "categoria": "C1 Sequencial",
+    "R": 1.0,
+    "LD": 1.0,
+    "exclusividade": 0.0,
+    "suporte": 2246
+   },
+   {
+    "fonte": "A_ACCEPTED",
+    "alvo": "A_ACTIVATED",
+    "p": 0.999,
+    "categoria": "C1 Sequencial",
+    "R": 1.0,
+    "LD": 1.0,
+    "exclusividade": 0.0,
+    "suporte": 2246
+   },
+   {
+    "fonte": "O_SELECTED",
+    "alvo": "A_REGISTERED",
+    "p": 0.998,
+    "categoria": "C1 Sequencial",
+    "R": 1.0,
+    "LD": 1.0,
+    "exclusividade": 0.0,
+    "suporte": 2246
+   },
+   {
+    "fonte": "O_SENT_BACK",
+    "alvo": "O_ACCEPTED",
+    "p": 0.998,
+    "categoria": "C1 Sequencial",
+    "R": 1.0,
+    "LD": 1.0,
+    "exclusividade": 0.0,
+    "suporte": 2243
+   },
+   {
+    "fonte": "A_ACCEPTED",
+    "alvo": "A_REGISTERED",
+    "p": 0.998,
+    "categoria": "C1 Sequencial",
+    "R": 1.0,
+    "LD": 1.0,
+    "exclusividade": 0.0,
+    "suporte": 2246
+   },
+   {
+    "fonte": "O_SENT_BACK",
+    "alvo": "A_APPROVED",
+    "p": 0.991,
+    "categoria": "C1 Sequencial",
+    "R": 1.0,
+    "LD": 1.0,
+    "exclusividade": 0.0,
+    "suporte": 2246
+   },
+   {
+    "fonte": "O_SENT_BACK",
+    "alvo": "A_REGISTERED",
+    "p": 0.989,
+    "categoria": "C1 Sequencial",
+    "R": 1.0,
+    "LD": 1.0,
+    "exclusividade": 0.0,
+    "suporte": 2246
+   },
+   {
+    "fonte": "A_PREACCEPTED",
+    "alvo": "A_ACTIVATED",
+    "p": 0.988,
+    "categoria": "C1 Sequencial",
+    "R": 1.0,
+    "LD": 1.0,
+    "exclusividade": 0.0,
+    "suporte": 2246
+   }
+  ]
+ },
+ "BPIC 2017 (offers)": {
+  "casos": 31509,
+  "eventos": 193849,
+  "atividades": 8,
+  "arestas_modelo": 17,
+  "candidatos": 39,
+  "detectados": 7,
+  "por_categoria": {
+   "C1": 0,
+   "C2": 3,
+   "C3": 0,
+   "C4": 2,
+   "C5": 2
+  },
+  "detectados_com_R_ge_099": 2,
+  "pares_R_ge_099": 9,
+  "tempo_grafo_s": 7.7,
+  "tempo_inferencia_ms": 6.0,
+  "top": [
+   {
+    "fonte": "O_Created",
+    "alvo": "O_Returned",
+    "p": 0.999,
+    "categoria": "C4 Estrutural",
+    "R": 1.0,
+    "LD": 0.999,
+    "exclusividade": 0.0,
+    "suporte": 21768
+   },
+   {
+    "fonte": "O_Accepted",
+    "alvo": "O_Refused",
+    "p": 0.999,
+    "categoria": "C2 Causal",
+    "R": 0.0,
+    "LD": 0.0,
+    "exclusividade": 1.0,
+    "suporte": 0
+   },
+   {
+    "fonte": "O_Accepted",
+    "alvo": "O_Sent (online only)",
+    "p": 0.998,
+    "categoria": "C2 Causal",
+    "R": 0.0,
+    "LD": 0.0,
+    "exclusividade": 0.253,
+    "suporte": 1345
+   },
+   {
+    "fonte": "O_Create Offer",
+    "alvo": "O_Returned",
+    "p": 0.994,
+    "categoria": "C4 Estrutural",
+    "R": 1.0,
+    "LD": 1.0,
+    "exclusividade": 0.0,
+    "suporte": 21768
+   },
+   {
+    "fonte": "O_Refused",
+    "alvo": "O_Accepted",
+    "p": 0.989,
+    "categoria": "C5 Comportamental",
+    "R": 0.0,
+    "LD": 0.0,
+    "exclusividade": 1.0,
+    "suporte": 0
+   },
+   {
+    "fonte": "O_Sent (online only)",
+    "alvo": "O_Accepted",
+    "p": 0.979,
+    "categoria": "C5 Comportamental",
+    "R": 0.078,
+    "LD": 0.912,
+    "exclusividade": 0.253,
+    "suporte": 1345
+   },
+   {
+    "fonte": "O_Returned",
+    "alvo": "O_Sent (online only)",
+    "p": 0.956,
+    "categoria": "C2 Causal",
+    "R": 0.539,
+    "LD": 0.999,
+    "exclusividade": 0.125,
+    "suporte": 1575
+   }
+  ]
+ },
+ "Helpdesk": {
+  "casos": 4580,
+  "eventos": 21348,
+  "atividades": 14,
+  "arestas_modelo": 13,
+  "candidatos": 169,
+  "detectados": 0,
+  "por_categoria": {
+   "C1": 0,
+   "C2": 0,
+   "C3": 0,
+   "C4": 0,
+   "C5": 0
+  },
+  "detectados_com_R_ge_099": 0,
+  "pares_R_ge_099": 1,
+  "tempo_grafo_s": 0.7,
+  "tempo_inferencia_ms": 3.5,
+  "top": []
+ },
+ "Receipt (WABO)": {
+  "casos": 1434,
+  "eventos": 8577,
+  "atividades": 27,
+  "arestas_modelo": 29,
+  "candidatos": 673,
+  "detectados": 9,
+  "por_categoria": {
+   "C1": 4,
+   "C2": 0,
+   "C3": 0,
+   "C4": 0,
+   "C5": 5
+  },
+  "detectados_com_R_ge_099": 8,
+  "pares_R_ge_099": 4,
+  "tempo_grafo_s": 0.2,
+  "tempo_inferencia_ms": 12.9,
+  "top": [
+   {
+    "fonte": "T16 Report reasons to hold request",
+    "alvo": "T20 Print report Y to stop indication",
+    "p": 0.999,
+    "categoria": "C5 Comportamental",
+    "R": 1.0,
+    "LD": 1.0,
+    "exclusividade": 0.0,
+    "suporte": 20
+   },
+   {
+    "fonte": "T11 Create document X request unlicensed",
+    "alvo": "T15 Print document X request unlicensed",
+    "p": 0.998,
+    "categoria": "C1 Sequencial",
+    "R": 1.0,
+    "LD": 1.0,
+    "exclusividade": 0.0,
+    "suporte": 39
+   },
+   {
+    "fonte": "T16 Report reasons to hold request",
+    "alvo": "T19 Determine report Y to stop indication",
+    "p": 0.998,
+    "categoria": "C5 Comportamental",
+    "R": 1.0,
+    "LD": 1.0,
+    "exclusividade": 0.0,
+    "suporte": 20
+   },
+   {
+    "fonte": "T07-3 Draft intern advice hold for aspect 3",
+    "alvo": "T07-2 Draft intern advice aspect 2",
+    "p": 0.997,
+    "categoria": "C5 Comportamental",
+    "R": 0.267,
+    "LD": 0.5,
+    "exclusividade": 0.2,
+    "suporte": 4
+   },
+   {
+    "fonte": "T11 Create document X request unlicensed",
+    "alvo": "T14 Determine document X request unlicensed",
+    "p": 0.995,
+    "categoria": "C1 Sequencial",
+    "R": 1.0,
+    "LD": 1.0,
+    "exclusividade": 0.0,
+    "suporte": 39
+   },
+   {
+    "fonte": "T08 Draft and send request for advice",
+    "alvo": "T09-1 Process or receive external advice from party 1",
+    "p": 0.995,
+    "categoria": "C1 Sequencial",
+    "R": 1.0,
+    "LD": 0.286,
+    "exclusividade": 0.0,
+    "suporte": 7
+   },
+   {
+    "fonte": "T17 Check report Y to stop indication",
+    "alvo": "T20 Print report Y to stop indication",
+    "p": 0.994,
+    "categoria": "C5 Comportamental",
+    "R": 1.0,
+    "LD": 1.0,
+    "exclusividade": 0.0,
+    "suporte": 20
+   },
+   {
+    "fonte": "T12 Check document X request unlicensed",
+    "alvo": "T15 Print document X request unlicensed",
+    "p": 0.975,
+    "categoria": "C5 Comportamental",
+    "R": 1.0,
+    "LD": 1.0,
+    "exclusividade": 0.0,
+    "suporte": 39
+   }
+  ]
+ }
+}

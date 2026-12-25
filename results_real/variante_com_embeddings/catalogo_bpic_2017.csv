@@ -1,0 +1,8 @@
+fonte,alvo,p,categoria,R,LD,exclusividade,suporte
+O_Created,O_Returned,0.999,C4 Estrutural,1.0,0.999,0.0,21768
+O_Accepted,O_Refused,0.999,C2 Causal,0.0,0.0,1.0,0
+O_Accepted,O_Sent (online only),0.998,C2 Causal,0.0,0.0,0.253,1345
+O_Create Offer,O_Returned,0.994,C4 Estrutural,1.0,1.0,0.0,21768
+O_Refused,O_Accepted,0.989,C5 Comportamental,0.0,0.0,1.0,0
+O_Sent (online only),O_Accepted,0.979,C5 Comportamental,0.078,0.912,0.253,1345
+O_Returned,O_Sent (online only),0.956,C2 Causal,0.539,0.999,0.125,1575

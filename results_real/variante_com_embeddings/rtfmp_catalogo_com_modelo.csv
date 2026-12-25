@@ -1,0 +1,89 @@
+fonte,alvo,p,detectado,categoria,gabarito,R,LD,exclusividade,suporte
+Insert Fine Notification,Send Appeal to Prefecture,0.917,False,C1 Sequencial,não rotulado,0.964,0.996,0.035,3996
+Add penalty,Send Appeal to Prefecture,0.89,False,C1 Sequencial,não rotulado,0.864,0.185,0.035,3996
+Insert Fine Notification,Insert Date Appeal to Prefecture,0.868,False,C1 Sequencial,não rotulado,0.955,0.168,0.035,4043
+Insert Fine Notification,Receive Result Appeal from Prefecture,0.668,False,C1 Sequencial,C1,0.999,0.998,0.001,998
+Insert Fine Notification,Notify Result Appeal to Offender,0.606,False,C1 Sequencial,C1,1.0,1.0,0.0,896
+Send Fine,Send Appeal to Prefecture,0.601,False,C1 Sequencial,C1,0.998,0.999,0.0,4141
+Send Fine,Payment,0.599,False,C5 Comportamental,—,0.327,0.856,0.665,23332
+Add penalty,Notify Result Appeal to Offender,0.483,False,C1 Sequencial,não rotulado,0.987,0.94,0.0,896
+Add penalty,Receive Result Appeal from Prefecture,0.479,False,C1 Sequencial,não rotulado,0.93,0.622,0.001,998
+Send Fine,Insert Date Appeal to Prefecture,0.438,False,C1 Sequencial,C1,0.995,0.961,0.0,4188
+Send Fine,Receive Result Appeal from Prefecture,0.308,False,C1 Sequencial,C1,1.0,1.0,0.0,999
+Insert Fine Notification,Payment,0.277,False,C2 Causal,—,0.28,0.802,0.717,19739
+Insert Fine Notification,Appeal to Judge,0.183,False,C1 Sequencial,não rotulado,0.969,0.461,0.031,538
+Payment,Send for Credit Collection,0.174,False,C2 Causal,C2,0.036,0.277,0.964,2126
+Appeal to Judge,Receive Result Appeal from Prefecture,0.158,False,C2 Causal,—,0.009,0.889,0.694,170
+Send Fine,Notify Result Appeal to Offender,0.132,False,C1 Sequencial,C1,1.0,1.0,0.0,896
+Insert Date Appeal to Prefecture,Add penalty,0.121,False,C5 Comportamental,—,0.042,0.133,0.035,4043
+Payment,Send Appeal to Prefecture,0.097,False,C2 Causal,—,0.006,0.833,0.871,533
+Payment,Insert Date Appeal to Prefecture,0.055,False,C2 Causal,—,0.003,0.818,0.863,574
+Notify Result Appeal to Offender,Send Appeal to Prefecture,0.047,False,C5 Comportamental,—,0.005,0.864,0.045,856
+Notify Result Appeal to Offender,Receive Result Appeal from Prefecture,0.043,False,C5 Comportamental,—,0.002,0.0,0.0,896
+Send Fine,Appeal to Judge,0.036,False,C1 Sequencial,C1,0.993,0.982,0.0,555
+Appeal to Judge,Send Appeal to Prefecture,0.021,False,C2 Causal,—,0.007,0.69,0.67,183
+Send for Credit Collection,Send Appeal to Prefecture,0.02,False,C2 Causal,—,0.004,0.0,0.932,282
+Insert Date Appeal to Prefecture,Payment,0.011,False,C2 Causal,—,0.008,0.975,0.863,574
+Appeal to Judge,Add penalty,0.011,False,C5 Comportamental,—,0.004,0.054,0.031,538
+Add penalty,Payment,0.009,False,C5 Comportamental,—,0.224,0.027,0.717,19739
+Add penalty,Insert Date Appeal to Prefecture,0.006,False,C1 Sequencial,—,0.157,0.002,0.035,4043
+Send Appeal to Prefecture,Payment,0.006,False,C2 Causal,—,0.007,0.961,0.871,533
+Appeal to Judge,Notify Result Appeal to Offender,0.003,False,C2 Causal,—,0.018,0.438,0.705,164
+Send for Credit Collection,Insert Date Appeal to Prefecture,0.003,False,C2 Causal,—,0.0,0.0,0.933,282
+Appeal to Judge,Insert Date Appeal to Prefecture,0.003,False,C2 Causal,C2,0.004,0.118,0.661,188
+Add penalty,Appeal to Judge,0.003,False,C1 Sequencial,—,0.434,0.668,0.031,538
+Receive Result Appeal from Prefecture,Appeal to Judge,0.002,False,C2 Causal,—,0.29,0.919,0.694,170
+Receive Result Appeal from Prefecture,Send Appeal to Prefecture,0.001,False,C5 Comportamental,—,0.009,0.615,0.043,956
+Send for Credit Collection,Payment,0.001,False,C5 Comportamental,não rotulado,0.0,0.0,0.964,2126
+Notify Result Appeal to Offender,Appeal to Judge,0.0,False,C2 Causal,—,0.267,0.02,0.705,164
+Insert Date Appeal to Prefecture,Appeal to Judge,0.0,False,C2 Causal,não rotulado,0.308,0.959,0.661,188
+Send Appeal to Prefecture,Insert Date Appeal to Prefecture,0.0,False,C5 Comportamental,—,0.001,0.5,0.0,4141
+Notify Result Appeal to Offender,Insert Date Appeal to Prefecture,0.0,False,C5 Comportamental,—,0.0,0.0,0.017,881
+Insert Date Appeal to Prefecture,Send for Credit Collection,0.0,False,C2 Causal,—,0.005,1.0,0.933,282
+Send for Credit Collection,Add penalty,0.0,False,C5 Comportamental,—,0.0,0.0,0.0,59013
+Send Appeal to Prefecture,Appeal to Judge,0.0,False,C2 Causal,—,0.277,0.974,0.67,183
+Send for Credit Collection,Receive Result Appeal from Prefecture,0.0,False,C2 Causal,—,0.0,0.0,0.715,285
+Send for Credit Collection,Insert Fine Notification,0.0,False,C5 Comportamental,—,0.0,0.0,0.0,59013
+Send Appeal to Prefecture,Send for Credit Collection,0.0,False,C2 Causal,—,0.005,0.989,0.932,282
+Receive Result Appeal from Prefecture,Insert Date Appeal to Prefecture,0.0,False,C5 Comportamental,—,0.0,0.0,0.016,983
+Receive Result Appeal from Prefecture,Add penalty,0.0,False,C5 Comportamental,—,0.001,0.261,0.001,998
+Notify Result Appeal to Offender,Add penalty,0.0,False,C5 Comportamental,—,0.0,0.0,0.0,896
+Payment,Add penalty,0.0,False,C5 Comportamental,—,0.051,0.051,0.717,19739
+Send Appeal to Prefecture,Add penalty,0.0,False,C5 Comportamental,—,0.005,0.174,0.035,3996
+Insert Date Appeal to Prefecture,Insert Fine Notification,0.0,False,C5 Comportamental,—,0.001,0.405,0.035,4043
+Appeal to Judge,Insert Fine Notification,0.0,False,C5 Comportamental,—,0.0,0.0,0.031,538
+Notify Result Appeal to Offender,Insert Fine Notification,0.0,False,C5 Comportamental,—,0.0,0.0,0.0,896
+Send Appeal to Prefecture,Insert Fine Notification,0.0,False,C5 Comportamental,—,0.0,0.333,0.035,3996
+Receive Result Appeal from Prefecture,Insert Fine Notification,0.0,False,C5 Comportamental,—,0.0,0.0,0.001,998
+Send for Credit Collection,Appeal to Judge,0.0,False,C2 Causal,—,0.0,0.0,0.733,148
+Send for Credit Collection,Notify Result Appeal to Offender,0.0,False,C2 Causal,—,0.0,0.0,0.682,285
+Payment,Receive Result Appeal from Prefecture,0.0,False,C2 Causal,—,0.003,0.333,0.52,480
+Add penalty,Insert Fine Notification,0.0,False,C5 Comportamental,—,0.0,0.0,0.0,79860
+Appeal to Judge,Send for Credit Collection,0.0,False,C2 Causal,—,0.003,0.784,0.733,148
+Add penalty,Send Fine,0.0,False,C5 Comportamental,—,0.0,0.0,0.0,79860
+Appeal to Judge,Send Fine,0.0,False,C5 Comportamental,—,0.0,0.0,0.0,555
+Insert Fine Notification,Send Fine,0.0,False,C5 Comportamental,—,0.0,0.0,0.0,79860
+Send for Credit Collection,Send Fine,0.0,False,C5 Comportamental,—,0.0,0.0,0.0,59013
+Payment,Send Fine,0.0,False,C5 Comportamental,—,0.005,0.0,0.665,23332
+Payment,Notify Result Appeal to Offender,0.0,False,C2 Causal,—,0.003,0.667,0.511,438
+Insert Date Appeal to Prefecture,Send Fine,0.0,False,C5 Comportamental,—,0.0,0.318,0.0,4188
+Payment,Insert Fine Notification,0.0,False,C5 Comportamental,—,0.003,0.667,0.717,19739
+Payment,Appeal to Judge,0.0,False,C2 Causal,—,0.005,0.333,0.542,254
+Notify Result Appeal to Offender,Send Fine,0.0,False,C5 Comportamental,—,0.0,0.0,0.0,896
+Send Appeal to Prefecture,Send Fine,0.0,False,C5 Comportamental,—,0.0,0.0,0.0,4141
+Receive Result Appeal from Prefecture,Send Fine,0.0,False,C5 Comportamental,—,0.0,0.0,0.0,999
+Receive Result Appeal from Prefecture,Send for Credit Collection,0.0,False,C2 Causal,—,0.005,0.996,0.715,285
+Notify Result Appeal to Offender,Send for Credit Collection,0.0,False,C2 Causal,—,0.005,0.098,0.682,285
+Appeal to Judge,Payment,0.0,False,C2 Causal,—,0.004,0.722,0.542,254
+Receive Result Appeal from Prefecture,Payment,0.0,False,C2 Causal,—,0.007,0.925,0.52,480
+Notify Result Appeal to Offender,Payment,0.0,False,C2 Causal,—,0.006,0.105,0.511,438
+Appeal to Judge,Create Fine,0.0,False,C5 Comportamental,—,0.0,0.0,0.0,555
+Notify Result Appeal to Offender,Create Fine,0.0,False,C5 Comportamental,—,0.0,0.0,0.0,896
+Insert Date Appeal to Prefecture,Create Fine,0.0,False,C5 Comportamental,—,0.0,0.0,0.0,4188
+Send for Credit Collection,Create Fine,0.0,False,C5 Comportamental,—,0.0,0.0,0.0,59013
+Receive Result Appeal from Prefecture,Create Fine,0.0,False,C5 Comportamental,—,0.0,0.0,0.0,999
+Send Appeal to Prefecture,Create Fine,0.0,False,C5 Comportamental,—,0.0,0.0,0.0,4141
+Send Fine,Create Fine,0.0,False,C5 Comportamental,—,0.0,0.0,0.0,103987
+Insert Fine Notification,Create Fine,0.0,False,C5 Comportamental,—,0.0,0.0,0.0,79860
+Payment,Create Fine,0.0,False,C5 Comportamental,—,0.0,0.0,0.0,69715
+Add penalty,Create Fine,0.0,False,C5 Comportamental,—,0.0,0.0,0.0,79860

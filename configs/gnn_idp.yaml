@@ -1,0 +1,17 @@
+# GNN-IDP (núcleo do artefato) — Tabela 7.1
+emb_dim: 64
+hidden: 128
+heads1: 8
+heads2: 4
+num_bases: 4
+dropout: 0.2
+use_rgcn: true
+heterogeneous: true
+pair_heads: 4
+use_pair_evidence: true
+quantum: false
+beta: 1.0
+lr: 0.003
+weight_decay: 0.0001
+epochs: 150
+patience: 30

@@ -1,0 +1,25 @@
+# GNN-IDP-2 — iteração 2 (escolhida na validação; ver results_v2/dev_validacao_B.txt)
+emb_dim: 64
+hidden: 128
+heads1: 8
+heads2: 4
+dropout: 0.2
+use_rgcn: false          # a ablação da iteração 1 mostrou que a camada R-GCN não contribuía
+heterogeneous: true
+pair_heads: 4
+use_pair_evidence: true
+eps_ple: 8               # codificação linear por partes das estatísticas de par
+mediated: true           # evidência de par lida do grafo (caminhos i-k-j e arestas diretas)
+med_dim: 16
+pos_weight_pow: 0.5      # peso da classe positiva = (neg/pos)^0.5
+quantum: false
+n_qubits: 4
+q_layers: 2
+q_encoding: angle
+lambda_mix: 0.5
+learn_lambda: true
+beta: 1.0
+lr: 0.003
+weight_decay: 0.0001
+epochs: 150
+patience: 30

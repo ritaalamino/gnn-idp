@@ -1,0 +1,102 @@
+[
+ {
+  "name": "A decodificador com embeddings",
+  "seed": 0,
+  "val": {
+   "precisao": 0.928,
+   "revocacao": 0.9667,
+   "f1": 0.9469,
+   "auc_roc": 0.9999,
+   "auc_pr": 0.9913
+  },
+  "cat": {
+   "0": 0.994,
+   "1": 0.923,
+   "2": 0.882,
+   "3": 1.0,
+   "4": 0.987
+  },
+  "fracao_marcada_logs_reais": {
+   "BPIC 2012": 0.312,
+   "BPIC 2017 (offers)": 0.795,
+   "Helpdesk": 0.018,
+   "Receipt (WABO)": 0.015
+  },
+  "t": 320
+ },
+ {
+  "name": "A decodificador com embeddings",
+  "seed": 1,
+  "val": {
+   "precisao": 0.9652,
+   "revocacao": 0.925,
+   "f1": 0.9447,
+   "auc_roc": 0.9998,
+   "auc_pr": 0.9901
+  },
+  "cat": {
+   "0": 0.98,
+   "1": 0.932,
+   "2": 0.863,
+   "3": 1.0,
+   "4": 0.986
+  },
+  "fracao_marcada_logs_reais": {
+   "BPIC 2012": 0.218,
+   "BPIC 2017 (offers)": 0.974,
+   "Helpdesk": 0.0,
+   "Receipt (WABO)": 0.013
+  },
+  "t": 264
+ },
+ {
+  "name": "B decodificador só com evidência de par",
+  "seed": 0,
+  "val": {
+   "precisao": 0.9487,
+   "revocacao": 0.925,
+   "f1": 0.9367,
+   "auc_roc": 0.9998,
+   "auc_pr": 0.985
+  },
+  "cat": {
+   "0": 1.0,
+   "1": 0.89,
+   "2": 0.916,
+   "3": 1.0,
+   "4": 0.971
+  },
+  "fracao_marcada_logs_reais": {
+   "BPIC 2012": 0.08,
+   "BPIC 2017 (offers)": 0.026,
+   "Helpdesk": 0.006,
+   "Receipt (WABO)": 0.006
+  },
+  "t": 375
+ },
+ {
+  "name": "B decodificador só com evidência de par",
+  "seed": 1,
+  "val": {
+   "precisao": 0.9194,
+   "revocacao": 0.95,
+   "f1": 0.9344,
+   "auc_roc": 0.9997,
+   "auc_pr": 0.9835
+  },
+  "cat": {
+   "0": 0.997,
+   "1": 0.878,
+   "2": 0.94,
+   "3": 1.0,
+   "4": 0.968
+  },
+  "fracao_marcada_logs_reais": {
+   "BPIC 2012": 0.12,
+   "BPIC 2017 (offers)": 0.026,
+   "Helpdesk": 0.0,
+   "Receipt (WABO)": 0.022
+  },
+  "t": 360
+ }
+]
